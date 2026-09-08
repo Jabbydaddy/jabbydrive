@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jabby — personal automation tools</title>
+<style>
+  :root { --bg:#fbfbfa; --fg:#1f1f1d; --muted:#5c5c56; --line:#e3e3de; --accent:#3a5a8c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16171a; --fg:#e8e8e4; --muted:#9a9a92; --line:#2c2e33; --accent:#8fb0e0; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:4rem 1.5rem 6rem; }
+  h1 { font-size:2rem; letter-spacing:-.02em; margin:0 0 .25rem; }
+  .sub { color:var(--muted); margin:0 0 2.5rem; }
+  h2 { font-size:1.05rem; margin:2.5rem 0 .75rem; letter-spacing:-.01em; }
+  p { margin:0 0 1rem; }
+  ul { margin:0 0 1rem; padding-left:1.25rem; }
+  li { margin:.35rem 0; }
+  a { color:var(--accent); }
+  .note { border-left:3px solid var(--line); padding:.1rem 0 .1rem 1rem; color:var(--muted); }
+  footer { margin-top:3.5rem; padding-top:1.25rem; border-top:1px solid var(--line);
+           color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jabby</h1>
+  <p class="sub">A set of personal automation tools, used by one person on their own Google account.</p>
+
+  <h2>What this is</h2>
+  <p>Jabby is a private collection of scripts and utilities its author uses to manage his own
+     email and files. It is not a product, it is not offered to other people, and there is no
+     sign-up. If you have arrived here from a Google consent screen, it is because the author
+     is authorising his own software to act on his own account.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Mailbox tidying</strong> — sorting, labelling and archiving the author's own Gmail.</li>
+    <li><strong>File synchronisation</strong> — keeping a folder of the author's Google Drive
+        available across his own devices (a Linux handheld and a private server), so files can be
+        moved between them and his phone.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Only the author. The application is not published to any app store or marketplace, has no
+     user accounts, and no mechanism for anyone else to connect to it.</p>
+
+  <div class="note">
+    <p>Because this is personal software that has not gone through Google's verification review,
+       Google shows an “unverified app” notice during authorisation. That notice is expected.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>The <a href="privacy.html">privacy policy</a> explains exactly what data the application
+     touches, where it is stored, and who it is shared with (nobody).</p>
+
+  <footer>
+    Personal project · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
